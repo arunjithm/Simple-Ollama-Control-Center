@@ -22,4 +22,4 @@ It provides ChatGPT-like UX while keeping all inference and data fully local.
 pkill ollama
 OLLAMA_ORIGINS=* ollama serve
 ```
-Open `Ollama Studio Pro.html` in Chrome or Edge.
+Open `Ollama Studio Pro.html` in Chrome or Edge or Safari
